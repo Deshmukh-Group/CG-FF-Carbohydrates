@@ -1,0 +1,391 @@
+*Parameters 
+
+!!!!!!!!!!!!! all things mapped !!!!!!!!!!!!!!!!!!!
+
+BONDS
+!
+!V(bond) = Kb(b - b0)**2
+!
+!Kb: kcal/mole/A**2
+!b0: A
+!
+!atom type   Kb          b0
+
+!!!!!!!!!!!!
+!!!!! D !!!!
+!!!!!!!!!!!!
+
+DRO DGC 100 1.90
+DRO DBC 100 1.85
+
+DGC DGC 160 2.56 !!!!!!!!!!!!!!!!!!!!!
+DBC DBC 100 2.26
+DGC DBC 100 2.25
+
+DGC DBB 100 2.68
+DBC DBB 100 2.75
+
+DBC DSB 100 1.98
+
+DRO DBB 100 2.24
+DRO DSB 100 1.49
+
+!!!!!!!!!!!!
+!!!!! L !!!!
+!!!!!!!!!!!!
+
+LRO LGC 100 1.90
+LRO LBC 100 1.85
+
+LGC LGC 140 2.56
+LBC LBC 100 2.26 
+LGC LBC 100 2.26
+
+LGC LMB 100 2.31
+LBC LMB 100 2.31
+
+LRO LMB 100 1.88
+
+!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!! linkage !!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!
+
+GSB BCL 100 2.60 !!! using atomistic C1 and C4 distance instead of mapped value 1.80
+GSB BBL 100 3.54 !!! using atomistic C1 and C5 distance instead of mapped value 2.26
+BSB BCL 100 2.40 !!! using atomistic C1 and C4 distance instead of mapped value 1.78
+!!!!!! new bonds within the ring !!!!!!
+
+!!!! D !!!!
+
+DRO GSB 100 1.47 !(C1-O1) !!! amylose, dextran
+DBC GSB 100 2.00 !(C1-C2) !!! amylose, dextran
+BCL DBC 100 2.26 !same as DBC DBC (C3-C4) !!! amylose
+BCL DBB 100 2.75 !same as DBC DBB (C4-C5) !!! amylose
+BBL DBC 100 2.67 !(C4-C5) !!! dextran
+BBL DRO 100 2.09 !(C5-O1) !!! dextran
+
+DRO BSB 100 1.47 !(C1-O1) !!! cellulose
+DBC BSB 100 2.03 !(C1-C2) !!! cellulose
+BCL DBC 100 2.26 !same as DBC DBC (C3-C4) !!! amylose, cellulose
+BCL DBB 100 2.75 !same as DBC DBB (C4-C5) !!! amylose, cellulose
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+!****************** ANGLES ************
+!V(angle) = Ktheta(Theta - Theta0)**2
+!V(Urey-Bradley) = Kub(S - S0)**2
+!Ktheta: kcal/mole/rad**2
+!Theta0: degrees
+!Kub: kcal/mole/A**2 (Urey-Bradley)
+!S0: A
+!
+! atom types             Ktheta  Theta0   Kub    S0
+!
+! polyol, aldose, ketose, new!!!!! adm, 11/08
+
+
+ANGLES
+
+!!!!!!!!!!!!
+!!!!! D !!!!
+!!!!!!!!!!!!
+
+DRO DGC DGC 65 70.390
+DRO DBC DGC 100 78.610
+DRO DGC DBC 100 97.480
+DRO DBC DBC 100 98.930
+
+DGC DGC DBC 46 90.070
+DBC DGC DBC 100 117.24
+DGC DBC DBC 100 100.37
+DBC DBC DBC 100 117.26
+
+DGC DBB DRO 100 63.73
+DBC DBB DRO 100 77.76
+
+DBC DSB DRO 100 127.49
+
+DGC DRO DBB 100 130.80
+DBC DRO DBB 100 161.23
+
+DGC DRO DSB 100 103.71
+DBC DRO DSB 100 135.99
+
+DBC DBC DBB 100 123.85
+DBC DGC DBB 100 122.73
+
+DBC DBC DSB 100 100.60
+
+!!!!!!!!!!!!
+!!!!! L !!!!
+!!!!!!!!!!!!
+
+LRO LGC LGC 26 70.420
+LRO LBC LGC 100 78.842
+LRO LGC LBC 100 98.160
+LRO LBC LBC 100 99.240
+
+LGC LGC LBC 32 90.170
+LBC LGC LBC 100 117.47
+LGC LBC LBC 100 100.22
+LBC LBC LBC 100 117.77
+
+LGC LMB LRO 100 78.490
+LBC LMB LRO 100 96.870
+
+LGC LRO LMB 100 125.83
+LBC LRO LMB 100 158.98
+
+LBC LGC LMB 100 117.24
+LBC LBC LMB 100 118.13
+
+!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!! linkage !!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!
+
+!!!! M1(D)C1-C*M2(D/L) !!!!
+DBC GSB BCL 100 109.26 !C1 (DGC ---> GSB) and C2/C3/C4 (DBC ---> BCL), C2-C1-C4*, starting monomer !!! from amylose
+
+!!!! M1(D)C1-C5*M2(D) !!!!
+DBC GSB BBL 100 116.31 !C1 (DGC ---> GSB) and C5 (DBB ---> BBL), C2-C1-C5*, starting monomer !!! from dextran
+
+!!!! M1(D)C1-C*M2(D/L) !!!!
+DRO GSB BCL 100 108.41 !C1 (DGC ---> GSB) and C2/C3/C4 (L/DBC ---> BCL), O1-C1-C4*, starting monomer, middle !!! from amylose
+
+!!!! M1(D)C1-C5*M2(D) !!!!
+DRO GSB BBL 100 102.74 !C1 (DGC ---> GSB) and C5 (DBB ---> BBL), O1-C1-C5* !!! from dextran
+
+!!!! M1(D/L)C1-C2/C3/C4*M2(D) !!!!
+GSB BCL DBC 100 102.19 !C1 (L/DGC ---> GSB) and C2/C3/C4* (L/DBC ---> BCL), C1-C4*-C3* !!! from amylose
+
+!!!! M1(D/L)C1-C4*M2(D) !!!!
+GSB BCL DBB 100 125.68 !C1 (L/DGC ---> GSB) and C4* (DBC ---> BCL), C1-C4*-C5* !!! from amylose
+
+!!!! M1(D/L)C1-C5*M2(D) !!!!
+GSB BBL DBC 100 132.97 !C1 (DGC ---> GSB) and C5 (DBB ---> BBL), C1-C5*-C4* !!! from dextran
+
+!!!! M1(D/L)C1-C5*M2(D) !!!!
+GSB BBL DRO 100 130.43 !C1 (L/DGC ---> GSB) and C5 (DBB ---> BBL), C1-C5*-O1* !!! from dextran
+
+DBC BSB BCL 100 109.26 !C1 (DBC ---> BSB) and C2/C3/C4 (DBC ---> BCL), C2-C1-C4*, starting monomer !!! from cellulose
+DRO BSB BCL 100 103.20 !!! from cellulose
+BSB BCL DBC 100 111.50 !!! from cellulose
+BSB BCL DBB 100 113.60 !!! from cellulose
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!! new angles within the ring !!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+!!!! D !!!!
+
+!!!!!! C1 bead DGC !!!!!!
+
+GSB DBC DBC 100 100.95 ! same as DGC DBC DBC, C1-C2-C3 !!! dextran, amylose
+DBC DBC BCL 100 117.18 ! same as DBC DBC DBC, C2-C3-C4 !!! amylose
+DBC DBC BBL 100 121.68 ! same as DBC DBC DBB, C3-C4-C5 !!! dextran
+DBC BCL DBB 100 124.33 ! same as DBC DBC DBB, C3-C4-C5 !!! amylose
+DBC BBL DRO 100 81.47 ! C4-C5-O1 !!! dextran
+BCL DBB DRO 100 77.93 ! same as DBC DBB DRO, C4-C5-O1 !!! amylose
+DGC DRO BBL 100 150.94 ! C5-O1-C1, end monomer !!! dextran
+GSB DRO BBL 100 150.94 ! C5-O1-C1, middle !!! dextran
+GSB DRO DBB 100 152.11 ! C5-O1-C1, starting monomer !!! dextran, amylose
+DRO GSB DBC 100 127.42 ! O1-C1-C2 !!! dextran, amylose
+
+BSB DBC DBC 100 95.00 ! cellulose
+DBC DBC BCL 100 117.18 ! cellulose
+DBC BCL DBB 100 127.33 ! cellulose
+BCL DBB DRO 100 80.93 ! cellulose
+BSB DRO DBB 100 135.11 ! cellulose
+DRO BSB DBC 100 127.42 ! cellulose
+
+DIHEDRALS
+!
+!V(dihedral) = Kchi(1 + cos(n(chi) - delta))
+!
+!Kchi: kcal/mole
+!n: multiplicity
+!delta: degrees
+!
+!atom types             Kchi    n   delta
+!
+
+!!!!!!!!!!!!
+!!!!! D !!!!
+!!!!!!!!!!!!
+
+DBB DRO DBC DBC 3 1 -261.24
+DBB DRO DBC DGC 3 1 -292.88
+DBB DRO DGC DBC	1 2 -292.05
+DBB DRO DGC DGC	2.6 1 -301.54
+
+DBC DBB DRO DBC	3 1 -93.96
+DBC DBB DRO DGC	1 2 -112.04
+DGC DBB DRO DBC	3 1 -81.97
+DGC DBB DRO DGC	1 2 -86.73
+
+DBC DBC DBB DRO	3 1 -181.64
+DBC DGC DBB DRO	3 1 -244.74
+
+DBC DBC DBC DGC	3 1 -206.78
+DBC DGC DBC DBC	3 1 -248.25
+DGC DBC DBC DGC	3 1 -235.85
+DGC DGC DBC DBC	5 1 -251.06
+DBC DBC DBC DBC 3 1 -174.75
+
+DBC DBC DGC DBB	3 1 -107.83
+DBC DBC DBC DBB	3 1 -185.82
+DGC DBC DBC DBB 3 1 -155.78
+
+DRO DBC DBC DBC	3 1 -174.79
+DRO DBC DGC DBC	3 1 -111.36
+DRO DGC DBC DBC	3 1 -118.63
+DRO DGC DGC DBC	3 1 -84.17
+
+DBC DBC DSB DRO	3 1 -214.42
+
+DBC DBC DBC DSB	3 1 -174.03
+
+DBC DSB DRO DBC	3 1 -109.25
+DBC DSB DRO DGC	3 1 -97.17
+
+DSB DRO DBC DBC	3 1 -225.49
+DSB DRO DGC DBC	3 1 -271.87
+
+!!!!!!!!!!!!
+!!!!! L !!!!
+!!!!!!!!!!!!
+
+LBC LBC LGC LGC	3 1 -109.21
+LGC LBC LBC LGC 2 1 -124.08
+LBC LGC LBC LBC 2 1 -112.09
+LBC LBC LBC LGC 2 1 -156.36
+
+LGC LBC LBC LMB	2 1 -204.92
+LBC LBC LGC LMB 2 1 -245.21
+
+LBC LMB LRO LBC	2 1 -229.16
+LBC LMB LRO LGC	2 1 -241.55
+LGC LMB LRO LBC	2 1 -260.48
+LGC LMB LRO LGC	2 1 -270.73
+
+LBC LBC LMB LRO	2 1 -176.32
+LBC LGC LMB LRO	2 1 -115.92
+
+LMB LRO LBC LBC	2 1 -127.29
+LMB LRO LBC LGC	2 1 -100.75
+LMB LRO LGC LBC	2 1 -77.82
+LMB LRO LGC LGC	5 1 -71.40
+
+LRO LBC LBC LBC	2 1 -183.47
+LRO LBC LGC LBC	2 1 -248.42
+LRO LGC LBC LBC	2 1 -240.36
+LRO LGC LGC LBC	4 1 -275.82
+
+!!!! new dihedrals within ring !!!!
+
+GSB DBC DBC DBC 5 1 -187.68 !C1-C2-C3-C4, start, amylose, dextran
+GSB DBC DBC BCL 2 1 -187.68 !C1-C2-C3-C4, middle, amylose !was 5
+DGC DBC DBC BCL 2 1 -187.68 !C1-C2-C3-C4, end, amylose !was 5
+
+DBC DBC DBC BBL 5 1 -185.82 !C2-C3-C4-C5, dextran, same as DBC DBC DBC DBB !was 3
+DBC DBC BCL DBB 2 1 -185.82 !C2-C3-C4-C5, amylose, same as DBC DBC DBC DBB !was 3
+
+DBC DBC BBL DRO 5 1 -181.64 !C3-C4-C5-O1, dextran, same as DBC DBC DBB DRO !was 3
+DBC BCL DBB DRO 2 1 -181.64 !C3-C4-C5-O1, amylose, same as DBC DBC DBB DRO !was 3
+
+DBC BBL DRO DGC 1 2 -112.04 !C4-C5-O1-C1, end, dextran, same DBC DBB DRO DGC
+DBC BBL DRO GSB 1 2 -112.04 !C4-C5-O1-C1, middle, dextran, same DBC DBB DRO DGC
+DBC DBB DRO GSB 1 2 -112.04 !C4-C5-O1-C1, start, dextran, amylose, same DBC DBB DRO DGC
+BCL DBB DRO DGC 2 1 -139.60 !C4-C5-O1-C1, end, amylose !was 5
+BCL DBB DRO GSB 2 1 -139.60 !C4-C5-O1-C1, middle, amylose !was 5
+
+DBB DRO GSB DBC 5 1 -246.48 !C5-O1-C1-C2, start, dextran, amylose
+BBL DRO GSB DBC 5 1 -244.48 !C5-O1-C1-C2, middle, dextran
+BBL DRO DGC DBC 5 1 -244.48 !C5-O1-C1-C2, end, dextran
+
+DRO GSB DBC DBC 5 1 -212.40 !O1-C1-C2-C3, dextran, amylose
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+!!!!!!!!!!!! linkage !!!!!!!!!!!!
+
+DBC GSB BBL DBC 1 2 305.0 !C2-C1-C5*-C4*, dextran
+!GSB BBL DBC DBC 5 3 142.5 !C1-C5*-C4*-C3*, dextran
+!GSB BBL DRO GSB 5 4 6.67 !C1-C5*-O1*-C1*, dextran
+!GSB BBL DRO DGC 5 4 6.67 !C1-C5*-O1*-C1*, dextran
+DBC GSB BBL DRO 1 2 -214.0 !C2-C1-C5*-O1*, dextran
+DBC DBC GSB BBL 5 1 -280.82 !C3-C2-C1-C5*, dextran
+BBL DRO GSB BBL 5 1 -107.0 !C5-O1-C1-C5*, dextran
+DBB DRO GSB BBL 5 1 -107.0 !C5-O1-C1-C5*, dextran
+DRO GSB BBL DBC 1 2 -160.0 !O1-C1-C5*-C4*, dextran
+!DRO GSB BBL DRO 1 2 10.0 !O1-C1-C5*-O1*, dextran
+
+GSB BCL DBC DBC 1 1 -302.0 !C1-C4*-C3*-C2*, amylose !was 5
+GSB BCL DBB DRO 2 1 -47.0 !C1-C4*-C5*-O1*, amylose !was 5
+DBC GSB BCL DBC 1 1 -240.0 !C2-C1-C4*-C3*, amylose !was 5
+DBC GSB BCL DBB 2 1 -80.0 !C2-C1-C4*-C5*, amylose !was 5
+DBC DBC GSB BCL 1 1 -283.0 !C3-C2-C1-C4*, amylose !was 5
+DBB DRO GSB BCL 1 1 -114.5 !C5-O1-C1-C4*, amylose !was 5
+DRO GSB BCL DBC 2 1 -72.0 !O1-C1-C4*-C3*, amylose !was 5
+DRO GSB BCL DBB 1 1 -190.0 !O1-C1-C4*-C5*, amylose
+
+DBC BSB BCL DBC 0.4 1 40
+DBC BSB BCL DBB 0.5 1 255
+DRO BSB BCL DBB 0.2 1 30
+DRO BSB BCL DBC 0.7 1 180
+BSB BCL DBC DBC 0.8 1 25
+BSB BCL DBB DRO 1.2 1 335
+DBC DBC BSB BCL 0.8 1 345
+DBB DRO BSB BCL 0.5 1 325
+
+!!!!!!!!!! for missing dihedrals !!!!!!!!!!!!!!!
+
+X X X X 0 0 0 ! sets all others not listed to 0
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+
+
+NONBONDED nbXmod  5 atom cdiel shift vatom vdistance vswitch -
+cutnb 14.0 ctofnb 12.0 ctonnb 10.0 eps 1.0 e14fac 1.0 wmin 1.5 
+                !adm jr., 5/08/91, suggested cutoff scheme
+
+!
+!epsilon: kcal/mole, Eps,i,j = sqrt(eps,i * eps,j)
+!Rmin/2: A, Rmin,i,j = Rmin/2,i + Rmin/2,j
+!
+!atom  ignored    epsilon      Rmin/2   ignored   eps,1-4       Rmin/2,1-4!
+
+!!!!from PSO !!!!
+DGC  0.0    -0.618100    2.0800
+DBC  0.0    -0.618100    2.0800
+DBB  0.0    -1.210000    2.2800
+DSB  0.0    -0.420000    2.0490
+DRO  0.0    -0.100000    1.6500
+LGC  0.0    -0.618100    2.0800 
+LBC  0.0    -0.618100    2.0800
+LMB  0.0    -0.780000    2.4500
+LRO  0.0    -0.100000    1.6500
+W1   0.0    -1.142500    2.1170
+BBL  0.0    -1.210000    2.2800
+GSB  0.0    -0.618100    2.0800
+BCL  0.0    -0.618100    2.0800
+
+NBFIX
+! Bead Emin Rmin
+! Types (kcal/mol) (Å)
+DBB     W1     -0.665592     4.621145
+DSB     W1     -0.192016     4.359746
+DRO     W1     -0.575341     4.263314
+DGC     W1     -0.846656     4.046277
+DBC     W1     -0.846656     4.046277
+LMB     W1     -0.213676     4.250000
+LRO     W1     -0.575341     4.263314
+LGC     W1     -0.846656     4.046277
+LBC     W1     -0.846656     4.046277
+BBL     W1     -0.665592     4.621145
+GSB     W1     -0.846656     4.046277
+BCL     W1     -0.846656     4.046277
+
+END
+

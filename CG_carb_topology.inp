@@ -1,0 +1,480 @@
+* Topology file for CG Monosaccharides
+
+MASS   1   DBB    44.0534 !C-C-O
+MASS   2   DMB    28.0540 !C-C
+MASS   3   DSB    14.0270 !C
+MASS   4   DRO    15.9994 !O
+MASS   5   DBC    30.0264 !C-O
+MASS   6   DGC    30.0264 !C-O
+MASS   7   W1     36.0300
+MASS   8   LBB    44.0534 !C-C-O
+MASS   9   LMB    28.0540 !C-C
+MASS  10   LSB    14.0270 !C  
+MASS  11   LRO    15.9994 !O
+MASS  12   LBC    30.0264 !C-O    
+MASS  13   LGC    30.0264 !C-O
+!!!!! glycosidic linked !!!!!
+MASS  14   BSB    13.0190 !C
+MASS  15   GSB    13.0190 !C
+MASS  16   BCL    30.0264 !C-O
+MASS  17   GCL    30.0264 !C-O
+MASS  18   BBL    44.0534 !C-C-O
+MASS  19   MBL    28.0540 !C-C
+MASS  20   SBL    14.0270 !C
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+!!!!!!!!!!!!!!!!!! D enatiomer !!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+RESI DAGL          0.00 ! alpha-D-glucose
+GROUP              
+ATOM  O1 DRO      0.00
+ATOM  C1 DGC      0.00
+ATOM  C2 DBC      0.00
+ATOM  C3 DBC      0.00
+ATOM  C4 DBC      0.00
+ATOM  C5 DBB      0.00
+
+BOND O1 C1  C1 C2  C2 C3  C3 C4
+BOND C4 C5  C5 O1
+
+RESI DBGL          0.00 ! beta-D-glucose
+GROUP              
+ATOM  O1 DRO      0.00
+ATOM  C1 DBC      0.00
+ATOM  C2 DBC      0.00
+ATOM  C3 DBC      0.00
+ATOM  C4 DBC      0.00
+ATOM  C5 DBB      0.00
+
+BOND O1 C1  C1 C2  C2 C3  C3 C4
+BOND C4 C5  C5 O1
+
+RESI DAGA          0.00 ! alpha-D-galactose
+GROUP              
+ATOM  O1 DRO      0.00
+ATOM  C1 DGC      0.00
+ATOM  C2 DBC      0.00
+ATOM  C3 DBC      0.00
+ATOM  C4 DGC      0.00
+ATOM  C5 DBB      0.00
+
+BOND O1 C1  C1 C2  C2 C3  C3 C4
+BOND C4 C5  C5 O1
+
+RESI DBGA          0.00 ! beta-D-galactose
+GROUP              
+ATOM  O1 DRO      0.00
+ATOM  C1 DBC      0.00
+ATOM  C2 DBC      0.00
+ATOM  C3 DBC      0.00
+ATOM  C4 DGC      0.00
+ATOM  C5 DBB      0.00
+
+BOND O1 C1  C1 C2  C2 C3  C3 C4
+BOND C4 C5  C5 O1
+
+RESI DAMN          0.00 ! alpha-D-mannose
+GROUP              
+ATOM  O1 DRO      0.00
+ATOM  C1 DGC      0.00
+ATOM  C2 DGC      0.00
+ATOM  C3 DBC      0.00
+ATOM  C4 DBC      0.00
+ATOM  C5 DBB      0.00
+
+BOND O1 C1  C1 C2  C2 C3  C3 C4
+BOND C4 C5  C5 O1 
+
+RESI DBMN          0.00 ! beta-D-mannose
+GROUP              
+ATOM  O1 DRO      0.00
+ATOM  C1 DBC      0.00
+ATOM  C2 DGC      0.00
+ATOM  C3 DBC      0.00
+ATOM  C4 DBC      0.00
+ATOM  C5 DBB      0.00
+
+BOND O1 C1  C1 C2  C2 C3  C3 C4
+BOND C4 C5  C5 O1   
+
+RESI DAFC          0.00 ! alpha-D-fucose
+GROUP              
+ATOM  O1 DRO      0.00
+ATOM  C1 DBC      0.00
+ATOM  C2 DGC      0.00
+ATOM  C3 DGC      0.00
+ATOM  C4 DBC      0.00
+ATOM  C5 DMB      0.00
+
+BOND O1 C1  C1 C2  C2 C3  C3 C4
+BOND C4 C5  C5 O1
+
+RESI DBFC          0.00 ! beta-D-fucose
+GROUP              
+ATOM  O1 DRO      0.00
+ATOM  C1 DGC      0.00
+ATOM  C2 DGC      0.00
+ATOM  C3 DGC      0.00
+ATOM  C4 DBC      0.00
+ATOM  C5 DMB      0.00
+
+BOND O1 C1  C1 C2  C2 C3  C3 C4
+BOND C4 C5  C5 O1
+
+RESI DARH          0.00 ! alpha-D-rhamnose
+GROUP              
+ATOM  O1 DRO      0.00
+ATOM  C1 DBC      0.00
+ATOM  C2 DBC      0.00
+ATOM  C3 DGC      0.00
+ATOM  C4 DGC      0.00
+ATOM  C5 DMB      0.00
+
+BOND O1 C1  C1 C2  C2 C3  C3 C4
+BOND C4 C5  C5 O1
+
+RESI DBRH          0.00 ! beta-D-rhamnose
+GROUP              
+ATOM  O1 DRO      0.00
+ATOM  C1 DGC      0.00
+ATOM  C2 DBC      0.00
+ATOM  C3 DGC      0.00
+ATOM  C4 DGC      0.00
+ATOM  C5 DMB      0.00
+
+BOND O1 C1  C1 C2  C2 C3  C3 C4
+BOND C4 C5  C5 O1
+
+RESI DAXL          0.00 ! alpha-D-xylose
+GROUP              
+ATOM  O1 DRO      0.00
+ATOM  C1 DGC      0.00
+ATOM  C2 DBC      0.00
+ATOM  C3 DBC      0.00
+ATOM  C4 DBC      0.00
+ATOM  C5 DSB      0.00
+
+BOND O1 C1  C1 C2  C2 C3  C3 C4
+BOND C4 C5  C5 O1
+
+RESI DBXL          0.00 ! beta-D-xylose
+GROUP              
+ATOM  O1 DRO      0.00
+ATOM  C1 DBC      0.00
+ATOM  C2 DBC      0.00
+ATOM  C3 DBC      0.00
+ATOM  C4 DBC      0.00
+ATOM  C5 DSB      0.00
+
+BOND O1 C1  C1 C2  C2 C3  C3 C4
+BOND C4 C5  C5 O1
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+!!!!!!!!!!!!!!!!!!   L enatiomer !!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+RESI LAGL          0.00 ! 
+GROUP              
+ATOM  O1 LRO      0.00
+ATOM  C1 LBC      0.00
+ATOM  C2 LGC      0.00
+ATOM  C3 LGC      0.00
+ATOM  C4 LGC      0.00
+ATOM  C5 LBB      0.00
+
+BOND O1 C1  C1 C2  C2 C3  C3 C4
+BOND C4 C5  C5 O1
+
+RESI LBGL          0.00 ! 
+GROUP              
+ATOM  O1 LRO      0.00
+ATOM  C1 LGC      0.00
+ATOM  C2 LGC      0.00
+ATOM  C3 LGC      0.00
+ATOM  C4 LGC      0.00
+ATOM  C5 LBB      0.00
+
+BOND O1 C1  C1 C2  C2 C3  C3 C4
+BOND C4 C5  C5 O1
+
+RESI LAGA          0.00 ! 
+GROUP              
+ATOM  O1 LRO      0.00
+ATOM  C1 LBC      0.00
+ATOM  C2 LGC      0.00
+ATOM  C3 LGC      0.00
+ATOM  C4 LBC      0.00
+ATOM  C5 LBB      0.00
+
+BOND O1 C1  C1 C2  C2 C3  C3 C4
+BOND C4 C5  C5 O1
+
+RESI LBGA          0.00 ! 
+GROUP              
+ATOM  O1 LRO      0.00
+ATOM  C1 LGC      0.00
+ATOM  C2 LGC      0.00
+ATOM  C3 LGC      0.00
+ATOM  C4 LBC      0.00
+ATOM  C5 LBB      0.00
+
+BOND O1 C1  C1 C2  C2 C3  C3 C4
+BOND C4 C5  C5 O1
+
+RESI LAMN          0.00 ! 
+GROUP              
+ATOM  O1 LRO      0.00
+ATOM  C1 LBC      0.00
+ATOM  C2 LBC      0.00
+ATOM  C3 LGC      0.00
+ATOM  C4 LGC      0.00
+ATOM  C5 LBB      0.00
+
+BOND O1 C1  C1 C2  C2 C3  C3 C4
+BOND C4 C5  C5 O1 
+
+RESI LBMN          0.00 ! 
+GROUP              
+ATOM  O1 LRO      0.00
+ATOM  C1 LGC      0.00
+ATOM  C2 LBC      0.00
+ATOM  C3 LGC      0.00
+ATOM  C4 LGC      0.00
+ATOM  C5 LBB      0.00
+
+BOND O1 C1  C1 C2  C2 C3  C3 C4
+BOND C4 C5  C5 O1   
+
+RESI LAFC          0.00 !alpha-L-fucose 
+GROUP              
+ATOM  O1 LRO      0.00
+ATOM  C1 LGC      0.00
+ATOM  C2 LBC      0.00
+ATOM  C3 LBC      0.00
+ATOM  C4 LGC      0.00
+ATOM  C5 LMB      0.00
+
+BOND O1 C1  C1 C2  C2 C3  C3 C4
+BOND C4 C5  C5 O1
+
+RESI LBFC          0.00 ! 
+GROUP              
+ATOM  O1 LRO      0.00
+ATOM  C1 LBC      0.00
+ATOM  C2 LBC      0.00
+ATOM  C3 LBC      0.00
+ATOM  C4 LGC      0.00
+ATOM  C5 LMB      0.00
+
+BOND O1 C1  C1 C2  C2 C3  C3 C4
+BOND C4 C5  C5 O1
+
+RESI LARH          0.00 ! 
+GROUP              
+ATOM  O1 LRO      0.00
+ATOM  C1 LGC      0.00
+ATOM  C2 LGC      0.00
+ATOM  C3 LBC      0.00
+ATOM  C4 LBC      0.00
+ATOM  C5 LMB      0.00
+
+BOND O1 C1  C1 C2  C2 C3  C3 C4
+BOND C4 C5  C5 O1
+
+RESI LBRH          0.00 ! 
+GROUP              
+ATOM  O1 LRO      0.00
+ATOM  C1 LBC      0.00
+ATOM  C2 LGC      0.00
+ATOM  C3 LBC      0.00
+ATOM  C4 LBC      0.00
+ATOM  C5 LMB      0.00
+
+BOND O1 C1  C1 C2  C2 C3  C3 C4
+BOND C4 C5  C5 O1
+
+RESI LAXL          0.00 ! 
+GROUP              
+ATOM  O1 LRO      0.00
+ATOM  C1 LBC      0.00
+ATOM  C2 LGC      0.00
+ATOM  C3 LGC      0.00
+ATOM  C4 LGC      0.00
+ATOM  C5 LSB      0.00
+
+BOND O1 C1  C1 C2  C2 C3  C3 C4
+BOND C4 C5  C5 O1
+
+RESI LBXL          0.00 ! 
+GROUP              
+ATOM  O1 LRO      0.00
+ATOM  C1 LGC      0.00
+ATOM  C2 LGC      0.00
+ATOM  C3 LGC      0.00
+ATOM  C4 LGC      0.00
+ATOM  C5 LSB      0.00
+
+BOND O1 C1  C1 C2  C2 C3  C3 C4
+BOND C4 C5  C5 O1
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+!!!!!!!!!!!!!!!!!! water !!!!!!!!!!!!!!!!!!!!!!!!
+
+RESI TIP          0.0 !
+GROUP
+ATOM W  W1  0.0
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!! patches for di/oligo/poly saccharides !!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!! C1 bonded to C2 !!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!
+
+PRES a12b          0.00 ! C1 of alpha (GC) bonded to C2 of beta (BC)
+GROUP
+ATOM 1C2  BCL      0.00
+ATOM 2C1  GSB      0.00
+
+BOND 1C2 2C1
+
+PRES b12a          0.00 ! C1 of beta (BC) bonded to C2 of alpha (GC)
+GROUP
+ATOM 1C2  GCL      0.00
+ATOM 2C1  BSB      0.00
+
+BOND 1C2 2C1
+
+PRES b12b          0.00 ! C1 of beta bonded to C2 of beta
+GROUP
+ATOM 1C2  BCL      0.00
+ATOM 2C1  BSB      0.00
+
+BOND 1C2 2C1
+
+PRES a12a          0.00 ! C1 of alpha bonded to C2 of alpha
+GROUP
+ATOM 1C2  GCL      0.00
+ATOM 2C1  GSB      0.00
+
+BOND 1C2 2C1
+
+!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!! C1 bonded to C3 !!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!
+
+PRES a13b          0.00 ! C1 of alpha bonded to C3 of beta
+GROUP
+ATOM 1C3  BCL      0.00
+ATOM 2C1  GSB      0.00
+
+BOND 1C3 2C1
+
+PRES b13a          0.00 ! C1 of beta bonded to C3 of alpha
+GROUP
+ATOM 1C3  GCL      0.00
+ATOM 2C1  BSB      0.00
+
+BOND 1C3 2C1
+
+PRES b13b          0.00 ! C1 of beta bonded to C3 of beta
+GROUP
+ATOM 1C3  BCL      0.00
+ATOM 2C1  BSB      0.00
+
+BOND 1C3 2C1
+
+PRES a13a          0.00 ! C1 of alpha bonded to C3 of alpha
+GROUP
+ATOM 1C3  GCL      0.00
+ATOM 2C1  GSB      0.00
+
+BOND 1C3 2C1
+
+!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!! C1 bonded to C4 !!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!
+
+PRES a14b          0.00 ! C1 of alpha bonded to C4 of beta
+GROUP
+ATOM 1C4  BCL      0.00
+ATOM 2C1  GSB      0.00
+
+BOND 1C4 2C1
+
+PRES b14a          0.00 ! C1 of beta bonded to C4 of alpha
+GROUP
+ATOM 1C4  GCL      0.00
+ATOM 2C1  BSB      0.00
+
+BOND 1C4 2C1
+
+PRES b14b          0.00 ! C1 of beta bonded to C4 of beta
+GROUP
+ATOM 1C4  BCL      0.00
+ATOM 2C1  BSB      0.00
+
+BOND 1C4 2C1
+
+PRES a14a          0.00 ! C1 of alpha bonded to C4 of alpha
+GROUP
+ATOM 1C4  GCL      0.00
+ATOM 2C1  GSB      0.00
+
+BOND 1C4 2C1
+
+!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!! C1 bonded to C5 !!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!
+
+PRES a16Bb         0.00 ! C1 of alpha bonded to C5 (BB) alpha/beta
+GROUP
+ATOM 1C5  BBL      0.00
+ATOM 2C1  GSB      0.00
+
+BOND 1C5 2C1
+
+PRES b16Bb         0.00 ! C1 of beta bonded to C5 (BB) alpha/beta
+GROUP
+ATOM 1C5  BBL      0.00
+ATOM 2C1  BSB      0.00
+
+BOND 1C5 2C1
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+PRES a16Mb         0.00 ! C1 of alpha bonded to C5 (MB) alpha/beta
+GROUP
+ATOM 1C5  MBL      0.00
+ATOM 2C1  GSB      0.00
+
+BOND 1C5 2C1
+
+PRES b16Mb         0.00 ! C1 of beta bonded to C5 (MB) alpha/beta
+GROUP
+ATOM 1C5  MBL      0.00
+ATOM 2C1  BSB      0.00
+
+BOND 1C5 2C1
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+PRES a16Sb         0.00 ! C1 of alpha bonded to C5 (SB) alpha/beta
+GROUP
+ATOM 1C5  MBL      0.00
+ATOM 2C1  GSB      0.00
+
+BOND 1C5 2C1
+
+PRES b16Sb         0.00 ! C1 of beta bonded to C5 (SB) alpha/beta
+GROUP
+ATOM 1C5  MBL      0.00
+ATOM 2C1  BSB      0.00
+
+BOND 1C5 2C1
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+END
